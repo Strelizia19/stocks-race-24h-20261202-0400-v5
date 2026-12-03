@@ -42,10 +42,15 @@ above were the combination that made money.
 ## Local dev grade
 
 Simulated replay (Python, same fill model): **+$14.99, 20 trades,
-max drawdown 0.74%** — beats the previous version's +$14.17 / 26 trades
-on PnL; trade count meets the 20-trade guardrail exactly, which is
-the honest weak spot of this entry (the window offers few good round
-trips, and every looser setting tested destroyed PnL).
+max drawdown 0.74%**. Official local grade (`grade-local`, process
+driver — Docker daemon unavailable on this machine):
+**net PnL +14.989075 USDC, 20 trades, win rate 0.80, max drawdown
+0.007429, fees 5.108863 USDC, net PnL at 2x fees +9.888809 USDC,
+guardrails met, 0 rejected orders, L1 regrade reproduced byte for
+byte**. Per symbol: NVDAX +12.274139 USDC (17 trades), TSLAX
++2.714936 USDC (3 trades), QQQX/SPYX untraded. Full grade output in
+the coordinator's grade folder (result_sha256
+65da277cab0391264514a402c74e27adc9e2891de7c2dddbb5018dd2ace0de05).
 
 Run the official local grade with the kit's CLI:
 
